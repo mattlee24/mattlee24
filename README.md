@@ -36,7 +36,7 @@
 
 <br />
 
-Product engineer at **[GetCrisp](https://github.com/GetCrisp)** by day. Freelance WordPress, Next.js, and web-app builds by night — based in the UK.
+Developer at **[GetCrisp](https://github.com/GetCrisp)** by day. Freelance WordPress, Next.js, and web-app builds by night — based in the UK.
 
 I ship full-stack experiences end-to-end: product UI, auth, data layers (**Firebase** & **Supabase**), CMS setups, and deployment. Clients get clear scope, fixed quotes, and full ownership of what we build.
 
