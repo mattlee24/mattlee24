@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Matt Lee — Full-stack developer" width="100%" />
+  <img src="https://cdn.jsdelivr.net/gh/mattlee24/mattlee24@master/assets/banner.svg" alt="Matt Lee — Full-stack developer" width="100%" />
 </div>
 
 <br />
@@ -28,10 +28,10 @@
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3500&pause=1400&color=94A3B8&center=true&vCenter=true&width=720&height=40&lines=Shipping+product+UI+%C2%B7+auth+%C2%B7+data+%C2%B7+deploy;Firebase+%26+Supabase+%C2%B7+Next.js+%C2%B7+WordPress" alt="Rotating focus" />
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="https://cdn.jsdelivr.net/gh/mattlee24/mattlee24@master/assets/divider.svg" width="100%" alt="" />
 
 <div align="center">
-  <img src="./assets/section-about.svg" width="100%" alt="About me" />
+  <img src="https://cdn.jsdelivr.net/gh/mattlee24/mattlee24@master/assets/section-about.svg" width="100%" alt="About me" />
 </div>
 
 <br />
@@ -44,10 +44,10 @@ I ship full-stack experiences end-to-end: product UI, auth, data layers (**Fireb
 - Strong focus on performance, clean architecture, and maintainable handovers
 - Comfortable owning design → code → ship → support
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="https://cdn.jsdelivr.net/gh/mattlee24/mattlee24@master/assets/divider.svg" width="100%" alt="" />
 
 <div align="center">
-  <img src="./assets/section-stack.svg" width="100%" alt="Tech stack" />
+  <img src="https://cdn.jsdelivr.net/gh/mattlee24/mattlee24@master/assets/section-stack.svg" width="100%" alt="Tech stack" />
 </div>
 
 <br />
@@ -110,10 +110,10 @@ I ship full-stack experiences end-to-end: product UI, auth, data layers (**Fireb
   <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel,netlify,postman,linux&perline=8" alt="Tools" />
 </p>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="https://cdn.jsdelivr.net/gh/mattlee24/mattlee24@master/assets/divider.svg" width="100%" alt="" />
 
 <div align="center">
-  <img src="./assets/section-projects.svg" width="100%" alt="Featured projects" />
+  <img src="https://cdn.jsdelivr.net/gh/mattlee24/mattlee24@master/assets/section-projects.svg" width="100%" alt="Featured projects" />
 </div>
 
 <br />
@@ -199,10 +199,10 @@ I ship full-stack experiences end-to-end: product UI, auth, data layers (**Fireb
 
 </details>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="https://cdn.jsdelivr.net/gh/mattlee24/mattlee24@master/assets/divider.svg" width="100%" alt="" />
 
 <div align="center">
-  <img src="./assets/section-focus.svg" width="100%" alt="What I own on a project" />
+  <img src="https://cdn.jsdelivr.net/gh/mattlee24/mattlee24@master/assets/section-focus.svg" width="100%" alt="What I own on a project" />
 </div>
 
 <br />
@@ -214,24 +214,24 @@ I ship full-stack experiences end-to-end: product UI, auth, data layers (**Fireb
 | **CMS &amp; handover** | WordPress/Bricks and headless CMS setups clients can maintain |
 | **Ship &amp; support** | Vercel deploys, managed hosting, docs, and post-launch care |
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="https://cdn.jsdelivr.net/gh/mattlee24/mattlee24@master/assets/divider.svg" width="100%" alt="" />
 
 <div align="center">
-  <img src="./assets/section-analytics.svg" width="100%" alt="GitHub analytics" />
+  <img src="https://cdn.jsdelivr.net/gh/mattlee24/mattlee24@master/assets/section-analytics.svg" width="100%" alt="GitHub analytics" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mattlee24&show_icons=true&theme=transparent&hide_border=true&title_color=7DD3FC&icon_color=38BDF8&text_color=CBD5E1&bg_color=0F172A00&ring_color=38BDF8" height="168" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mattlee24&layout=compact&theme=transparent&hide_border=true&title_color=7DD3FC&text_color=CBD5E1&bg_color=0F172A00&langs_count=8" height="168" alt="Top languages" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=mattlee24&show_icons=true&hide_border=true&title_color=7DD3FC&icon_color=38BDF8&text_color=CBD5E1&bg_color=0F172A&ring_color=38BDF8" height="168" alt="GitHub stats" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=mattlee24&layout=compact&hide_border=true&title_color=7DD3FC&text_color=CBD5E1&bg_color=0F172A&langs_count=8" height="168" alt="Top languages" />
   <br />
-  <img src="https://streak-stats.demolab.com?user=mattlee24&theme=transparent&hide_border=true&ring=38BDF8&fire=34D399&currStreakLabel=7DD3FC&sideLabels=94A3B8&dates=64748B&stroke=1E293B&background=0F172A00" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=mattlee24&hide_border=true&ring=38BDF8&fire=34D399&currStreakLabel=7DD3FC&sideLabels=94A3B8&dates=64748B&stroke=1E293B&background=0F172A" alt="GitHub streak" />
   <br />
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=mattlee24&bg_color=0f172a&color=7dd3fc&line=38bdf8&point=34d399&area_color=38bdf8&area=true&hide_border=true&custom_title=Contribution%20activity" width="100%" alt="Contribution graph" />
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="https://cdn.jsdelivr.net/gh/mattlee24/mattlee24@master/assets/divider.svg" width="100%" alt="" />
 
 ### Currently
 
@@ -245,7 +245,7 @@ Open to collaboration and interesting product problems
 <br />
 
 <div align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Let's build something great together" />
+  <img src="https://cdn.jsdelivr.net/gh/mattlee24/mattlee24@master/assets/footer.svg" width="100%" alt="Let's build something great together" />
   <br /><br />
   <a href="https://mattdev-site.vercel.app">Portfolio</a>
   &nbsp;·&nbsp;
