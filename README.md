@@ -247,7 +247,7 @@ Open to collaboration and interesting product problems
 <div align="center">
   <img src="https://raw.githubusercontent.com/mattlee24/mattlee24/master/assets/footer.png" width="100%" alt="Let's build something great together" />
   <br /><br />
-  <a href="https://mattdev-site.vercel.app">Portfolio</a>
+  <a href="https://mattfreelance.co.uk">Website</a>
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/mattlee24/">LinkedIn</a>
   &nbsp;·&nbsp;
