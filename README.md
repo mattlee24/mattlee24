@@ -161,7 +161,7 @@ I ship full-stack experiences end-to-end: product UI, auth, data layers (**Fireb
         <img src="https://img.shields.io/badge/Vercel-F0F9FF?style=flat&logo=vercel&logoColor=0F172A" alt="Vercel" />
         <img src="https://img.shields.io/badge/Tailwind-F0F9FF?style=flat&logo=tailwindcss&logoColor=0284C7" alt="Tailwind" />
       </p>
-      <p><a href="https://mattdev-site.vercel.app">Live site →</a></p>
+      <p><a href="https://mattfreelance.co.uk">Live site →</a></p>
     </td>
   </tr>
   <tr>
@@ -173,7 +173,7 @@ I ship full-stack experiences end-to-end: product UI, auth, data layers (**Fireb
         <img src="https://img.shields.io/badge/Cal.com-F0F9FF?style=flat&logo=caldotcom&logoColor=0F172A" alt="Cal.com" />
         <img src="https://img.shields.io/badge/Tailwind-F0F9FF?style=flat&logo=tailwindcss&logoColor=0284C7" alt="Tailwind" />
       </p>
-      <p><a href="https://opal-life-coaching.vercel.app">Live site →</a></p>
+      <p><a href="https://opallifecoaching.launchenv.co.uk">Live site →</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/mattlee24/HelixOS">HelixOS</a></h3>
