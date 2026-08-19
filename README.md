@@ -223,12 +223,9 @@ I ship full-stack experiences end-to-end: product UI, auth, data layers (**Fireb
 <br />
 
 <div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=mattlee24&show_icons=true&hide_border=true&title_color=0284C7&icon_color=38BDF8&text_color=475569&bg_color=F0F9FF&ring_color=7DD3FC" height="168" alt="GitHub stats" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=mattlee24&layout=compact&hide_border=true&title_color=0284C7&text_color=475569&bg_color=F0F9FF&langs_count=8" height="168" alt="Top languages" />
   <br />
   <img src="https://streak-stats.demolab.com?user=mattlee24&hide_border=true&ring=38BDF8&fire=34D399&currStreakLabel=0284C7&sideLabels=64748B&dates=94A3B8&stroke=BAE6FD&background=F0F9FF" alt="GitHub streak" />
   <br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mattlee24&bg_color=f0f9ff&color=0284c7&line=38bdf8&point=34d399&area_color=7dd3fc&area=true&hide_border=true&custom_title=Contribution%20activity" width="100%" alt="Contribution graph" />
 </div>
 
 <img src="https://raw.githubusercontent.com/mattlee24/mattlee24/master/assets/divider.png" width="100%" alt="" />
